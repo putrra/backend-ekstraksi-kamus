@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+uploads/
+*.pyc
+.env
+full_extracted.json
+bsn_extracted.json
